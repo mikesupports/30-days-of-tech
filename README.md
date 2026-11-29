@@ -13,3 +13,4 @@ I'm a DevOps trainee in the Aurora cohort, learning in public.
 | 13 | WSL setup |
 | 14 | Ubuntu on WSL |
 | 16 | Linux guided lab |
+| 19 | Linux networking and Bash |
